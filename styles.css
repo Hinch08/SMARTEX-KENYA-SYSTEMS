@@ -335,7 +335,7 @@ h3 { font-size: 1.25rem; }
 .about__points strong { display: block; font-size: 1.05rem; }
 .about__points span { font-size: .82rem; color: var(--slate); }
 .about__panel {
-  background: #000000;
+  background: linear-gradient(160deg, var(--navy-900), var(--navy-700));
   color: #e8eefb;
   border-radius: var(--radius);
   padding: 2.2rem;

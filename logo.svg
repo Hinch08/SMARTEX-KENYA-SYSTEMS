@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="120" height="120" rx="28" fill="url(#sg)"/>
+
+  <!-- Circuit paths forming the S -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.95">
+    <!-- Top curve of S -->
+    <path d="M 78 34 C 78 24, 64 20, 52 24 C 38 28, 34 40, 42 48"/>
+    <!-- Bottom curve of S -->
+    <path d="M 42 72 C 34 80, 38 92, 52 96 C 64 100, 78 96, 78 86"/>
+    <!-- Connecting middle bar -->
+    <path d="M 42 48 L 42 72"/>
+    <path d="M 78 34 L 78 86" opacity="0"/>
+  </g>
+
+  <!-- Circuit nodes (dots at key points) -->
+  <g fill="#ffffff">
+    <circle cx="78" cy="34" r="5"/>
+    <circle cx="42" cy="48" r="5"/>
+    <circle cx="42" cy="72" r="5"/>
+    <circle cx="78" cy="86" r="5"/>
+  </g>
+
+  <!-- Accent node (top-right, slightly glowing) -->
+  <circle cx="78" cy="34" r="7" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
+  <circle cx="42" cy="72" r="7" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
+</svg>
